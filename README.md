@@ -31,3 +31,6 @@ A responsive food delivery web app built using **React**, **Redux**, and **Tailw
 ```bash
 git clone https://github.com/your-username/food-delivery-app.git
 cd food-delivery-app
+
+
+Live project: https://yashfoodapp.netlify.app/
